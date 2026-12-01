@@ -222,3 +222,24 @@ Not forgeries, but a "yes" read wrongly:
 - An account whose contract adds full access keys on someone else's call: such a key is real.
 - On the fork: a callback that does not check the promise succeeded, an account or key taken from
   the caller instead of the result, a user signature not bound to the fork's id and a nonce.
+
+## How permissionless it is
+
+- **Anyone can submit blocks and proofs.** `submit_block` and `prove_access_key` are open; the
+  contract rejects any block without signatures of more than 2/3 of the current mainnet stake, so
+  nobody needs to check what a relayer sends.
+- **Anyone can relay.** A dishonest relayer can only stop; one honest relayer is enough to keep
+  the contract current (1-of-N honesty, for liveness only).
+- **Anyone can serve proofs.** The nearcore patch is open; any node running it will do, ours is
+  just one.
+
+Two places are not permissionless:
+
+1. **The checkpoint given to `new`** is taken on trust (a trusted, or weak subjectivity,
+   checkpoint). Anyone can compare the `new` arguments in the deploy transaction with mainnet,
+   but nothing does it automatically.
+2. **The contract account's keys.** While they exist, their holder can replace the code. Remove
+   them or hand the account to a DAO.
+
+After that, the model is trust-minimized: a checkpoint trusted once, and the honest 2/3
+supermajority that mainnet itself rests on.
