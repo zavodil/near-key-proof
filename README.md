@@ -8,6 +8,36 @@ Beyond a checkpoint given at deployment and NEAR's own consensus assumptions, no
 the contract checks mainnet's validator signatures, merkle paths and the state trie itself. The
 node and the relayer that supply data can lie; they cannot make the contract accept a lie.
 
+## What the proof is, and why it can be trusted
+
+It is a light client proof: the data a NEAR light client checks (NEP-25) plus a path in the state
+trie. Not a ZK proof, and not an oracle's word. It has two kinds of parts:
+
+- **Validator signatures** (ed25519) over a mainnet block H. They tie H to mainnet.
+- **Hashes and merkle paths** from H down to the access key. They tie the key to H.
+
+Why it cannot be forged:
+
+1. **Hashes bind everything below the head.** H's hash covers its header, and the header holds
+   `block_merkle_root` (all earlier blocks) and `prev_state_root` (the state roots of all
+   shards). A state root covers the whole shard state through the trie. Changing any byte on the
+   way (the key, its permission, a trie node, a state root) changes every hash above it up to H's,
+   so a forgery that keeps H's hash needs a sha256 collision or second preimage.
+2. **Signatures bind the head to mainnet.** H's hash is inside the message the validators sign.
+   Getting more than 2/3 of the epoch's stake to sign a block takes their private keys: an
+   ed25519 forgery, or control of that stake.
+3. **The validator set is bound as well.** From the checkpoint on, each epoch's block producers
+   are accepted only as the set the previous epoch's producers signed (`next_bp_hash`).
+
+So it does not matter who builds or sends the proof: our node, a relayer or the user. A proof that
+passes can be built only from blocks mainnet's validators have finalized. A false "yes" needs one
+of: broken sha256 or ed25519; more than 2/3 of block producer stake, or of the chunk validators of
+the account's shard; or control of the checkpoint or of the contract account (see Trust and limits).
+
+What a passing proof states: in the state that final mainnet block B commits to, at most
+`freshness_window_ns` old, the account has this key with `FullAccess`. A full node reads the same
+fact from its database; the contract checks it without one.
+
 ## How the contract decides
 
 `prove_access_key(proof)` answers yes only if every step below holds. Each step relies only on the
@@ -42,9 +72,6 @@ any failed step panics with the step's reason.
 Approvals are aligned with the block producers of H's epoch, one slot each. At the last block of
 an epoch mainnet appends slots for the next epoch's new producers; as in NEP-25, only the epoch's
 own producers count, and the tool drops the extra slots.
-
-`prove_access_key` takes all of it in one call and returns
-`{account_id, public_key, nonce, block_hash, block_height, block_timestamp_ns}`, or panics.
 
 ## Code
 
@@ -149,3 +176,31 @@ PROOF_RPC_URL=http://<patched-node>:3030 \
 RPC endpoints: `MAINNET_RPC_URL`, `CONTRACT_RPC_URL` (default: FastNEAR with the key from
 near-cli's config), `PROOF_RPC_URL` (the patched node). They are never printed.
 `SIGN_WITH=sign-with-legacy-keychain` for keys in `~/.near-credentials`.
+
+## How the proof could be broken
+
+Assuming the relayer keeps the contract's head within one epoch of mainnet. The relayer cannot
+forge anything; what it must do is not fall behind. A false "yes" then takes one of:
+
+1. **The contract account or the checkpoint.** Whoever can deploy to the contract account can
+   replace the code; a `new` given another chain's block and validators follows that chain. Fix
+   by removing the account's keys (or a DAO) and publishing the `new` arguments.
+2. **More than 2/3 of block producer stake** signing a block that is not mainnet's, or the keys
+   of that stake leaking. Mainnet itself is broken at that point. If the contract fell many epochs
+   behind, the keys of validators that have since left would be enough (a long-range attack);
+   relaying every epoch closes that.
+3. **The chunk validators of the account's shard.** With more than 2/3 of their stake, they can
+   endorse a state transition that adds the key; block producers include the chunk honestly and
+   the contract, which does not re-execute, accepts it. Nodes tracking the shard would see it.
+4. **Cryptography:** a sha256 collision or second preimage, or an ed25519 forgery.
+5. **A bug here.** The trie decoder ([contract/src/trie.rs](contract/src/trie.rs)) and the byte
+   layouts ([contract/src/types.rs](contract/src/types.rs)) are checked against mainnet data, not
+   fuzzed or reviewed: a decoder that returns another key's value would be a forgery.
+
+Not forgeries, but a "yes" read wrongly:
+
+- A key deleted less than `freshness_window_ns` ago is still proven.
+- An account deleted and re-created by someone else: the proof is about the new owner.
+- An account whose contract adds full access keys on someone else's call: such a key is real.
+- On the fork: a callback that does not check the promise succeeded, an account or key taken from
+  the caller instead of the result, a user signature not bound to the fork's id and a nonce.
