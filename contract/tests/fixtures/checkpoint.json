@@ -1,0 +1,721 @@
+{
+  "approvals_after_next": [
+    "ed25519:67odr9mr2k6WPGJxEsx2wYjDyyrCETG6RncpTbSn5ZfQ8FXwJcw5UAvTVKvkRUf1tV43C419r5LG26vKR48pZjh2",
+    "ed25519:56wfZV3ZELBdAvJpjEd8eyPRbD5rbNAfPvAZBwfT2qfoWYB5fXeb9BBSFtYQfNhc36WxYrx84639egWjwPhHwbKv",
+    "ed25519:3DjP8mNjCjg86i6MGc9AfmKwbCNadSs2tZG2aBXUbf9arfi2MKQNyyk3ngPSEkjHViXS7brtZzyhns8SuLrjpsov",
+    null,
+    "ed25519:39zDsoV98aGKbd2km7obTkXjEg3phnNJntMQcSYsTaWbryzDdjhAHrhEG1KLVZCFNeRF7vkANHhu1SGDZbjkWf8g",
+    "ed25519:qZvsFDFmR2ayWBRHrmtNg5d1tt6CZw7wfzdjkHE8AtpEqsJzKttTcZVNVZo9NgkFZ3kyevuc2LUek1Gud3zbLhm",
+    null,
+    null,
+    "ed25519:2rDVu8LtBePhoc6iMhAiNq9qbE5LTcGFPF56XjPJGKf4mNMR36Z55eH4EiwfQcmnwnGG65ykAeBSYhthjG5fMopr",
+    "ed25519:3LSAEQeneMcCXTB1BLgXVWMzv2csRgVeNNp6C9Q1CUTeASExAecLeyAbHKGyEMSujhq1RKS5cTbzZu1zP5YcaxRe",
+    "ed25519:z5ywbLWefhZjAshFQRVw5e62i1Miy5J3ESZ7cxGemDDSyjarDFT4tdGb7kKLZzmo3Ub1isXD7NKmdUTtMqA9H7U",
+    "ed25519:5xg4nK66aDX3Av8ixm1YnTHWyo5DEmBSDcjpzCri9ah6nCS7by3xuvgbpGYU9h8bnKewgHKK8DinHHGRPeG63McJ",
+    null,
+    "ed25519:63DqeK19qKyJNUVjosmXhMXgWEigsYyDK5SfzAPExAJHFGxnmtGK27WPXGqLDU9WYR7wNmTpcYks6XZnXFwDBM3s",
+    "ed25519:4tmouRohBDAWPGcTB1iBgRSX9HALfN1PdNVbFkwLGDpzJK4igxngmrcoPLznkXepuibXr26Svqk1EdKicVhpjZeb",
+    null,
+    "ed25519:4PvTro7Fui2J3PKryZ5iezX2xHRnC6jiDq7MKQSx78QvtiTYtPyMqs2JYhs36unDQLSmDDKVZfoVQc7kuCf1wyYo",
+    "ed25519:3HdzmrEbTUFQyMGhtWu5RjqsYbrRhAHiZfhdZihqDmZvtfKKfaKi6kznuzCj5CVbnPVrCr2NC3iUYkAAsgbJidea",
+    null,
+    "ed25519:TrGuzTKiXtHKKoWtqHERgdNXrLPexbntvmuTzoN4gcTNCEY99MVsxUYucKgx7xLU1mH7gjxLdntCUbGYTWrAG2W",
+    null,
+    "ed25519:24L3qzWUdcPttTGzhqcCtSdjpQkmq2bgeXnD9RG3jDiEbWxY5iFoDRNVP2yF3cZzzMxwWhECrBSuxwhokLiG4Myy",
+    "ed25519:3KbcGcKFR5EAKoTm95z1yAzma6T7qD8udvXH6MKw9bdybkusuZT7FVANWg9uC9dNp16KmQE2aUxjjzWVWYzGEPPN",
+    "ed25519:5hAk3RQqLQAENCZBfQZetgxK2KLKQeFVWpEUoaHhnna4uUAiQzVf4uRd18Bm13G6efR4fXiCccJW8r6p5eRSkBcb",
+    null,
+    null,
+    "ed25519:5ZZ9Dm7cULY4L3RB1UfM2j6vKxvT5ufRKTFHyXEFWnMr856bnfccdgm9AMrpbuULbgHHUzbssgohNAvXUhp7QynX",
+    "ed25519:kjb3T8PXovTmAKDGVAqquX2L3Hz2dnTc6mtbuixxFwnRbE6bPPDiVmtXbzYgS9pm9uhPy4QqqFXob6T34kUPqso",
+    "ed25519:gyZzWwepr8K1qJWs5EbbBt8hNjc2vocMpojiNMyr3KqYpr2PNaX9Dv6uyo2Mogi4u659jML7JeEX7xDkJ9CS797",
+    "ed25519:4srhA5nKRpHU5JcvzEwCibyjtv9uxQrYkYpurRviHTuWuSgmExiBY26YqKMYze4HKfEYzEua8MDh86yiQutkt8EE",
+    "ed25519:51LG9bb9VstQgse5rrmPpg9F5FVhV8h47tHY7Q3T1VRyy6uBeSJxj9q49Dd4f37PCXysd7RSsLK7D7XZySGS1bEX",
+    "ed25519:4Y2LtUKaXfGTjxQWTTBpRb9DLZrCAJgQbGurav9onYt98rBqZ28Xx18DPt7PtbzjnRApTrwgdY4BWAoegTkG2zmM",
+    null,
+    "ed25519:5XKjuvhH91NGLn1Khv6fcDvvp2uPzrZrXVapy6so17oCpg2pxKxU7JAjjrUz17cY1jJtxhx1hhtMGVtm1AJiCLFG",
+    null,
+    null,
+    "ed25519:45B6wBmvzmYk63dt3x9QcuCCNc1xmohdmFZPbSqhfWw9X4iSo2XtEDY6Qst57h8prLtK896cB5J6xfTGR5G9pZB7",
+    "ed25519:2Dk5oP2DvUAZKpbiM2VJ2A3mjTdwb5iGmu3XnZBoKyemJsrx8VvNnzLWDSnt8JwcQHoQshmqCXkFmVc1QbVpRyux",
+    null,
+    null,
+    "ed25519:SJQo5LBmoBqtZCAoByCQ5FydmSjPQVHQPeFSBbiyy3b6L9gG8hQ4VkXe7NsV5v2Mmh4KBzdjfP17o8h1pUNUZnu",
+    null,
+    "ed25519:3bRstvGSgMHhCqd98PrzrRT8aP5GfWZhBe9rKP7yaQR8uUvUakziXKnWh5a9XUuvLt16ymedcndXJBYKELteJDAo",
+    "ed25519:3Z46hVdvNb57SUx6kWZ7CHG7yXXRqk6NUNWKVC6FT4q8EEa5Cgp4A9oCC3mEBkJdJXfhgyctkkEsR8VRRHVwNuVt",
+    "ed25519:wrjiPzirD96aoHbtBHktrHDkz97q3UkRHHrWLjL5d2CrXffiu5nFdFECze1ESh7SUu5eWKAFtS7QEB2Kyf14GfW",
+    "ed25519:2cTvvawmT5RPtEPz7Pgeodf5apoctRpid4AcJMKhKdLoqe9sbj4E1bnTRYGA4H3ocpC2iHb8HrHxZo55cfgsRzWp",
+    "ed25519:xvPhWH3Q4zv2BHWEnm6dzrfEGeXMmmYYhzziZU2qxVwbyYm7mCp6LA86WbWjxJwD8zm7Zeh3JiL84D6NDFCsFZ9",
+    "ed25519:2hfukja3TUq3wgJiLrXmmF2gomovuDPwRh85oN1n4eJTBdNFH9DWCfFXXGu9ARAqDjrxMZZPg1dLuW8ZFqAuQsxP",
+    "ed25519:3pxXQyUmwahN7TLXbRYuVP2zqSpy4Rtbukz4SBS4UxGVmEGSpwEW1WuGPDLgo4vYT5nKcEW9Kvhbgog1tB13iE3x",
+    "ed25519:4bhWHwXEW8i14M8Sn24ARnGZppZ1B1UmLgdkFvADpttaL2iyCx6HdKAZigffgYev2rZD3R1xfUk4eC8NZrzhBg7z",
+    "ed25519:31iQvsbrkWPiNt3YWmRprJC8H9hU7WntsS49r5wuTxqc2AXcQkUVo4pk5oWKiupYc1N4mkMF8PcCAhD94qsZRLpx",
+    "ed25519:XoB2ShUcRdYRowFBR9YBKyVyf5nMw1grkxRxDGBaCup5qxu7n9cbb5CTGPLuNKdAu56aWPK4m9b8PyshwW3Ta7y",
+    "ed25519:2s11g27rCDhXpgtY9qNi3nd9F1ZbR7gHXhPSRY6c5GYU43bdoXdpJrRfBtpdsocSFWaja4dN1NMXCWk6dgvKYhGg",
+    null,
+    "ed25519:vXPgwdocqs7AiSF7d4onrc5Vu5hqCtVc2tMRaYD5kg2Juob9ahizavgz31g1q8VJUKzRPR5YZpMY5gSaA6iRt3y",
+    "ed25519:2FZDSDp4HCZDZRUjRJdAnt1FbiQgJGnuDVzxoHpcLtFScRWtB4rXta5uy1NQ3EizsbatpGTSFP1sbDAqxkdEaeK2",
+    "ed25519:aLrXespHH498gByoYymMezMm5rmFumuPBDJS1vJKr7v6ciQmfBUe4FBgke9EpQNKWCVy7mmvKKN6kt4AJcsxCPh",
+    null,
+    "ed25519:2ShjZaXjBv2D1zRScJccWvLSEBa9ZHoHS6twgEBkt55ujXWwndB4nKCqGDQrcgJmzq1WQZJH8HJMzKyNuFkWUorG",
+    null,
+    "ed25519:HMgCa7bgrQ3DiQ3SZVikQb3CFn9EH4K8pPLEenDQuvwP1eQTzz5uANQSRcM2HAr5qq8mHMd1ahx73GGAndfsA6v",
+    null,
+    "ed25519:4Ki7FG2nSXuUHUgrHSTZ6wR8EhdXk5WMPg8Nm6iCUn7JeuVzzkwz9dzgNWcSgkadY3ZyJ8q71LstPu76CWwgmB4a",
+    "ed25519:4LC6Gz7SiMzPpFNgyzDefBpxqjA6vYaFA8n9ZCbitViNaCP28dBdYpTWpSKcod2QdsFajnPWBf2Ajg7AgWeQi86v",
+    "ed25519:312HpcJKpUD1hBj5ZYhU46L78Up8S2qzutbqNNC3gvMkWkYCo6pFGkA1PE3ypD77NPgVoJcZGhEXGo8XpSanoKYX",
+    "ed25519:5tvmzcaLwHCoLSgKYv5zDHaZWEjPJfAwhQr2qubk7jvfiPqQrSLLDXw8DNP3PAnY9BU5SGjuZsk4BDsSxJCKtQ5h",
+    "ed25519:4un6HDcTexrYMpAvGNSwWL1ND8t9Ftm69SjA1NpMCiw6rPtGvLYCwdWGn7sG4xLq6WTsdhkvXauZid2FNXW5F3Kc",
+    "ed25519:4oVRgFk7SpdgpS3gYPvspQsyhbvKV9q5BXCXU2F2TriZ2nJmFME6sNA3ipR4gqZooZ2Hoqfvtfe6vjr3W4VXpKVu",
+    "ed25519:fXaHy1CUCMe8ZULVjsF3Nqf7MXN7UttdP3b5YMerinXp2xK8xT9zUeuuTr99N8YSrVNW6J1u6VcnfgvY3pLDeeA",
+    null,
+    "ed25519:QbNMBAFWBgs2tgSvDx9PSW9mXjYtUjL6b8NVjyyzVRW6jS2NLVFYdroszKaJLApfqGGQuamTzNdm4paPxhe6ADo",
+    "ed25519:2FrjBNNfiBiqvecRmZsqRKbiSZ2xZpkBH4BNdJ6AL3LWqKib4aVEn9PnhYqvsoC7pUcnCGhGsd99QPiybXK15sf4",
+    "ed25519:29iUoEciihge6xWPZfWSK5bY2Z3qHkfsutgueg1YEJJbNzUoLMiijkxjcNtWqrV91bDV2xf4KdmaADCudrU5BpGQ",
+    null,
+    null,
+    null,
+    "ed25519:LHPBU557mucvXK5PQxNrdUeomWy3ukqAnPeeavtaPPbnpiafotkdn5qLtd1ReBAU4odJ3Q6pfXPrpL258vr2osj",
+    null,
+    null,
+    "ed25519:656VMRDjEarG3vDMVfd4Lm2AujS6mfaNbJ4iapLkEV4gVPvdzP5wyMxoGCJaHU1PJHHcA2iLnNGPk7s4EfKwhPA5",
+    "ed25519:62nkYSzHrghw9XXpPNaK8LTXrwaPkGn2nVZfKA22sK7HxeLqnmaFUDh4UfPaHUBT7f8mSGE8k3hp9ormgfdrfQdZ",
+    null,
+    "ed25519:sg7kHKHu7KRLcQAzjrKURxQQzfv7tiGhPGX7b3FbkprTR6E3MQAuEnUZzhyiK3efXCXm3QtZ1ZKdGKtJNqZnpf5",
+    "ed25519:5aZM4HKEtwxeMge1kkQsK34DP8nJKmE5nVsbkrZNQUkjUQcT9jtQyAwX63NZVb6hXLe7d92epuieEvstSG2hCujX",
+    "ed25519:5sJbXaEyN89vD2hraNZe6rqyG3hjj4TinEEr5EQfwpC4zidhiziJ3Y19jz1iTA1Qhr8NQa9BzFTAaitNKBoMpywH",
+    "ed25519:mKmLDxo3T9wWscsxmy6r6dPGRQgJny4qSdVyGwyeKJnvqCxz2QdhRHCoLWSDThdUJGZosqAApk1mgrFpZ1CKWz4",
+    "ed25519:67LGAhMR31duGJ8qB98TC8Z6y9qLY28mQ3fzCHBwu9xM9JnQXFCbptYaXQbbNMQZUDWHqAd9TDjrXpm5nxhBXSz6",
+    null,
+    "ed25519:4fe1At7hG6NsscaT559iFES5mmUXydMZeqqf5rdEAMQugktfai2eGsHs6KxpYzFrwpkrnJtMZWDgBm92Z11JjKkd",
+    "ed25519:3QFX7ahUuLj4Jee7fYtLAUbwtUD2GkTxotVvKJaSBDdgP4aweTJpF96bknEsVzZDJZr9TKz1XhdbpoNeoqtpwvL2",
+    "ed25519:4MDd8wuXajoZQ7Fun8PoNyUv6ELK2FJZeUQxoWm2RShhtWbxhbaSfsXgdR9Bp2ShrExkedAXGAwzyLSXSwHqEaQf",
+    "ed25519:2n6ehLnY8taXt4E4bj8e64PTJFbXAaX51emfQhSa2Pcu9JUFbn8W5X2tGUdCnm2rrAMNhXTasFcQ9Ef9iyWDKPpQ",
+    "ed25519:2JHAKKpdwcAeAacMfKaHsC6mXy5atNGj5XgXfezass8U4HbnKHCttbpdhQSPdZmT2gFnorKKHomJoq4udtump6JW",
+    "ed25519:sNWzKigut8mwqAnmq3KBXomzSmWYrnzcquBJ8EZDTeQFXipXZQ6nACnaWwYZNK1bRfdMLeux1Y33sh1kE8SNgt1",
+    "ed25519:654FYLPFL2PRhEoddV2aoSwDoWNE6CiGviou8yM4m4dFj9HSRviqjn5U7N6hi9hEXXj7drYrxUmVL9vGQCET1ntb",
+    null,
+    null,
+    null,
+    "ed25519:gCMYmwmUPLPsLxHDj3R1VALp1aENAXyfTXHa8su4LDXqYv2K79sthpVw7rQMofNWGieDAkk68pfXdSuSLeaF8R4",
+    null,
+    "ed25519:4BeM6r1wUcTmhnHdqz1R12i1VHk83M1yhBpuijMAREzeurRtZEUkgz1tCyxbvGgmpMxes7Z4p1m1AbWMajL5XAz3"
+  ],
+  "inner_lite": {
+    "block_merkle_root": "9iMLcrmtGrz6PcqEAWLCKkUb2ed6d1D3wXcgmt4rhVPe",
+    "epoch_id": "CnuJ74W8CFdU9avFC3MBQ9ykKeaZ2zshtLSz7i4MbQTV",
+    "height": 227029934,
+    "next_bp_hash": "ZRpprh15kpobu2jx5veZYbRKhLApZPJYg1tkb2aygAP",
+    "next_epoch_id": "7pBqAvuvqwhjEQQnaxVFWtypMHayemTQwyhWFpQoW7uZ",
+    "outcome_root": "GdRymczoqq2tUGHQY9KupXtQxxhADL1usvEpVZVeWh9y",
+    "prev_state_root": "4RhfNVJ9ZfgDZn7Kz6tcrUzR7XARWZerzEceDB1PrpFr",
+    "timestamp": 1796109121800827462,
+    "timestamp_nanosec": "1796109121800827462"
+  },
+  "inner_rest_hash": "HkJcCNBhepJ5kAmwDMUHJXDnXAmAxRsqcxmsK6iu5W76",
+  "next_block_inner_hash": "46uedeoFypLK4dnircJ94vYibFz8FZsJG7QKn4cwYhgf",
+  "next_bps": [
+    {
+      "account_id": "astro-stakers.poolv1.near",
+      "public_key": "ed25519:2nPSBCzjqikgwrqUMcuEVReJhmkC91eqJGPGqH9sZc28",
+      "stake": "32590382244753013375537907527486",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "figment.poolv1.near",
+      "public_key": "ed25519:7RjyY1bRKDqkshbKZtgpQdwsdxou8j9my8g1hPKZ9ngM",
+      "stake": "29004252459574934210674680429048",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "ledgerbyfigment.poolv1.near",
+      "public_key": "ed25519:Gc2QWoxLN8ryX1Dyje8va4ojt5GpnUQwHyvXZnrAY84A",
+      "stake": "23163255933875867761115216214312",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "staked.poolv1.near",
+      "public_key": "ed25519:9noQuLD3hC84YJFuTxZrpAuKTzmMbQrxKYG6KL9hKymo",
+      "stake": "23044201103014746673476229438029",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "zavodil.poolv1.near",
+      "public_key": "ed25519:HHARoU1hANWF9hu7YRstDDvgyigBhUeUuqecRVr8dpUz",
+      "stake": "20324516941173225915046409679573",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "bitwise_2.poolv1.near",
+      "public_key": "ed25519:GXgXiCJKZqts15cicyogD9jrwukksHev8gwiQLXV4X7e",
+      "stake": "19980460277598192972760493350202",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "binancenode1.poolv1.near",
+      "public_key": "ed25519:Bb7uPEocbsiQwRfPmsiiiM88DodtuYnBDi6dKZ4JZo2N",
+      "stake": "19908677415908619029475096054051",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "sumerian.poolv1.near",
+      "public_key": "ed25519:BLvNwUb1nQWympnmsHTtH7HCMeH6gSaYkjNsdee9AvzR",
+      "stake": "18834751289952936701616270397294",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "aca87218e28c41f5a693dee3dff12238.poolv1.near",
+      "public_key": "ed25519:4NUpJFsD9D45T2bcHyfAVFynQWqZxTLdzuHjeGB229Bw",
+      "stake": "17221396224867149922527171439178",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "liver.pool.near",
+      "public_key": "ed25519:aiKNxj28QB3P6jSu3FghugQC2edj9zBuwU1Uts1jey2",
+      "stake": "15772959617622083282158403051327",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "cnear-1.poolv1.near",
+      "public_key": "ed25519:7Gu3MA3K19YPfSmKoCmvHNSTbjB1bJ8nh7WgHAQwh3VF",
+      "stake": "15750525242376206943119275590764",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "cnear-3.poolv1.near",
+      "public_key": "ed25519:AZgnwraW9dvNbK7wFCrLHWjaKxf4oqz7bfkUAqGp3Z7k",
+      "stake": "15738826774608416805495090389307",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "cnear-2.poolv1.near",
+      "public_key": "ed25519:FkDe52RCJ5kcWk5LGcv2SVTsftu7vBUogcGYqnf6RLCP",
+      "stake": "15737371215511539923374236616813",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "bitwise_1.poolv1.near",
+      "public_key": "ed25519:CkB8YAco8rimZwi6uBF5DT8Tcf3EXAMgTvyhumpDEwCx",
+      "stake": "12805686167449140812872413301007",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "kiln-1.poolv1.near",
+      "public_key": "ed25519:8ZNqVxH3Ndq44qYjyt3FZjKYEwfXxkHK7fN4bPmobLTP",
+      "stake": "12363758768497421960777736236106",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "svrn.pool.near",
+      "public_key": "ed25519:BBZb5f4m2Q6awf334gaRbsVAbKUbsRCjsdg23VwwKtJ7",
+      "stake": "12083999602757859032166958547439",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "epic.poolv1.near",
+      "public_key": "ed25519:68HExKDtw1CjGzopZ8fMAMhMSZRVKRhwLzLQmGKtFNzT",
+      "stake": "11831491264225246326136454084003",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "svrn-luganodes.pool.near",
+      "public_key": "ed25519:6vLGUL4XVVcsSa8DP6hu1ZoXQJaT9nLhEJ7LXs86zKsQ",
+      "stake": "11439322194885275507962666227788",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "svrn-ai.poolv1.near",
+      "public_key": "ed25519:7Tk8RNCZFMPdhdVKiU3iFgtjs7EMuDMYJBRniiJpiQK2",
+      "stake": "11115559344201838973531306604657",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "metapool01.pool.near",
+      "public_key": "ed25519:9mZg1Evg2iFeb5vWq4K1EndFevM4FoaYmyp6p3ismStG",
+      "stake": "10775674873649337657573059016412",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "nearvana.poolv1.near",
+      "public_key": "ed25519:6MwUEw3mvuxkThHoahzK9R9kvStTf9dDjFubVi3P4rkb",
+      "stake": "10493774765080783936038223292126",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "svrn_bitwise.poolv1.near",
+      "public_key": "ed25519:EoWPts6rYPnnEWwCnEAaBt1DdUSxqycL6ic8o1Ff3vXw",
+      "stake": "10492940726058296306550870378136",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "stake1.poolv1.near",
+      "public_key": "ed25519:7EiVt9i7SmULDKEnAXBFSMzwUmZdxUYDFkP73MZuCH1h",
+      "stake": "10471808700097412005372045888307",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "p2p-org.poolv1.near",
+      "public_key": "ed25519:J441YAvvYvjWs3aVzjc5KLLWRzmhQTEMaymPyWFkMGeG",
+      "stake": "9855965807883914484995221747217",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "dragonfly.poolv1.near",
+      "public_key": "ed25519:6Gj8MRp9KqfdiXa35LJcZnqeBNNEZoYk6ysvpzHaruvq",
+      "stake": "8084262867860479498632129660237",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "allnodes.poolv1.near",
+      "public_key": "ed25519:AGEeyukQdMtg8EttsU39YLgryhao8yQeVwQTut5bbWdL",
+      "stake": "6948738669566361500230412153220",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "macrodatarefinement.poolv1.near",
+      "public_key": "ed25519:HmQuv1zdAgssWhooJYLN5E9kT5GJLfnRyYf1wvGmFwCg",
+      "stake": "6741165171734144785881556871862",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "bisontrails.poolv1.near",
+      "public_key": "ed25519:Emk6wQJtpQZRJCvvPmmwP9GD2Pk37xxRpmb5uRvJpX62",
+      "stake": "6550850633353017992636600522480",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "silentnodes.pool.near",
+      "public_key": "ed25519:5F5X4qxVdHGfK3Lyy9JDiNCU7gUoUwvUbbwG1cvTCToz",
+      "stake": "6083491035576578643791210475038",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "svrn-twinstake.poolv1.near",
+      "public_key": "ed25519:yAyas3xDmjiPLXupaW8B16a3qCr4Uwa4yUitqaqSWaM",
+      "stake": "6035655652754552410694214190301",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "d1.poolv1.near",
+      "public_key": "ed25519:7ZhMRwnSHGJtWjGBZiRhhSi6XyqKeNHtnEXsVTNdrsk6",
+      "stake": "5948590265304719217280838196442",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "lst-pool.near",
+      "public_key": "ed25519:2rKRwBMPeRcKTsxSFWE4JN7g8dBUYsLqy5fBpMYb988F",
+      "stake": "5320605262085920914168502641744",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "legends.poolv1.near",
+      "public_key": "ed25519:DNK46DeHKeJPF9YetmNxZnqtpkeLjdUb9ezSRCue3TpB",
+      "stake": "4964638126003783741807214905939",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "okx-earn.poolv1.near",
+      "public_key": "ed25519:Azc3qHTnXr4cA4uS2keabZAwuYBYUGgCbJZz3strR9cF",
+      "stake": "4765465127201281662732519837600",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "stakin.poolv1.near",
+      "public_key": "ed25519:85UGfKdVoxX9u86JsBMxmVHBguYonnM3vTR2WoD5GkEg",
+      "stake": "4613922230615923897654870482278",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "northernlights.poolv1.near",
+      "public_key": "ed25519:7HXh6iS9Rh92Uj1c5T9fPjQXPLnti4Rr2cJQcJEYpdGV",
+      "stake": "4598411570553415740824983349093",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "republic.poolv1.near",
+      "public_key": "ed25519:5sT6xtwxvLARW6y3KURYmyFd5SokJFhiK4jyqbamzzZ6",
+      "stake": "4327825643177141206226689633390",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "rekt.poolv1.near",
+      "public_key": "ed25519:FoAaUdVKEHtVokG1aVmJNou61YcfQhXmaZ5Hnfsz4fHC",
+      "stake": "3802780715921017074172150499308",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "ni.poolv1.near",
+      "public_key": "ed25519:8sRAjT6nFnCtGmppKXFuwqvRre5EPspZCLncFc5Aok7z",
+      "stake": "3560584259900964339743295837045",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "everstake.poolv1.near",
+      "public_key": "ed25519:4JLvwa1r2eAxHLyKeDJnpqMG5f2Z9rr49rwuTwb9g8u2",
+      "stake": "3404822245804591044309769321958",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "gtnode-0.poolv1.near",
+      "public_key": "ed25519:ESZAXhfon4ddSTeym3T9bGJ3H5g6468ZRhSPn77Anzr1",
+      "stake": "3327057267477840362281231376573",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "nearfans.poolv1.near",
+      "public_key": "ed25519:GM8vWM4TqTt7jh3sXYCAs2KPyn4vEmAceteBGEFYhyku",
+      "stake": "3129308786787237228019106537510",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "nearone.pool.near",
+      "public_key": "ed25519:HYRRAMtyXPCVHdyk89WsRyrirbUKXe7CBmLfFzZGSwtm",
+      "stake": "2837237534204614623595144721487",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "x.poolv1.near",
+      "public_key": "ed25519:EBgfeKJ5oZhhJUdutdRMdTwaeJrgNHHEDntQGr2gFo9R",
+      "stake": "2810571209426993714389159908410",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "here.poolv1.near",
+      "public_key": "ed25519:4QZx48u84AC6eWJ3iaup5YDh2HuxF6k855fmAut88Ms6",
+      "stake": "2633533708657021344578334689176",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "bitcoinsuisse.poolv1.near",
+      "public_key": "ed25519:Cy2sboVqjDk6d3d2A2AJZBdFvokjk7sjZpYATLjcQSCj",
+      "stake": "2355644241252102717002217546012",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "lux.poolv1.near",
+      "public_key": "ed25519:HzTGTDfTz63QGvvUdMGozFeaENFGyYAoSrqYJb23qZFN",
+      "stake": "2282551018291272632939468172605",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "erm.poolv1.near",
+      "public_key": "ed25519:88nnN6LAuCbJaj9wucd1WUMfTtdv2s3njpvozHft8oQ5",
+      "stake": "2261561339520710484098388431949",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "anonymous.poolv1.near",
+      "public_key": "ed25519:Hoj7LbPwNwAkLFhf8z2aDF1BG6NDSrq1BfkdaKqPfbXx",
+      "stake": "2252289891587189127941780125076",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "npro.poolv1.near",
+      "public_key": "ed25519:B18DXGfGuYnb5vjFbbug17fTYPdhco9xnjdVGruHLQqk",
+      "stake": "2204988456888219914493409704689",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "blockdaemon.poolv1.near",
+      "public_key": "ed25519:3GNFSJiFQQ1rnR68T4eZRff2omPhg1CTewUHBJpQAdyc",
+      "stake": "2180378377462796867650645551272",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "dsrvlabs.poolv1.near",
+      "public_key": "ed25519:9SACdsDDgXA2WZLfJvpkKbu22Exxtc4CMbeHmVnN2P4a",
+      "stake": "2148900281301895986435778448261",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "chorusone.poolv1.near",
+      "public_key": "ed25519:AZwJAgu2qRxHwdpj8ioZEFGcc2jbaZGN7ZvUe7CuXtM7",
+      "stake": "2141517338864430450525795995761",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "baziliknear.poolv1.near",
+      "public_key": "ed25519:E4LAWdgLifBEoaWvhRNy5vpdAnUc3GsUHePeiAurZY5v",
+      "stake": "2099876830024778496587498691954",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "moonlet.poolv1.near",
+      "public_key": "ed25519:GkDwzPckMfhkdYgyFG69Uph8RJ12BcV9xNeZW2q93ZJD",
+      "stake": "2067652623178988470287949400416",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "cryptium.poolv1.near",
+      "public_key": "ed25519:5Y9hW8cKBb5RnsJBqttHHC5ujz5zcZZ5xnrJPwkCWmGQ",
+      "stake": "2061605661746379415986398553274",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "buildlinks.poolv1.near",
+      "public_key": "ed25519:Hd3irGt4zEqRPAzcFszX3oTkVWRFFxdecDvShCJSS1Wg",
+      "stake": "2049097455893629326978824797554",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "twinstake.poolv1.near",
+      "public_key": "ed25519:HckUvc5poFR2BU5PzpdLbJ6htGAiRKu3YTy25gkczVzp",
+      "stake": "2039105214944951773467477570602",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "sofarsonear.poolv1.near",
+      "public_key": "ed25519:B6qiMAHjUPGXe81kUvYfXkfsnZpE7vYc5KZEUsrPzTuL",
+      "stake": "2005367978172169990147603621633",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "stakesabai.poolv1.near",
+      "public_key": "ed25519:6abauNvvWnEkagjVpWRy2tZJdzPkmqurUjteMTKk5KQF",
+      "stake": "1928424454473095140289653863025",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "meteor.poolv1.near",
+      "public_key": "ed25519:EyZ3S2grenoe4GJ1bLzAhCmG9NhP45EyAzu3XPyaBLwg",
+      "stake": "1926128947872544529775431072046",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "falcon.pool.near",
+      "public_key": "ed25519:Agcr7VXcS45ZHRfEVq8cDPyYZac5oxcmNGg2XsdRWpQj",
+      "stake": "1795938651364447486018219867782",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "autostake.poolv1.near",
+      "public_key": "ed25519:J1n1HfoxgKHjA7HHeqeXKShaW5CPYi72FEMWS3F7DMNm",
+      "stake": "1790040685499971805898157943354",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "lunanova.poolv1.near",
+      "public_key": "ed25519:qkfP4NsSuHybdLhdvvYQ2Y9xWPsd249thEvrzbJBKNc",
+      "stake": "1726257529642333259200152167748",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "openshards.poolv1.near",
+      "public_key": "ed25519:4Xm73PiAGMZu3mZg4gF7j96iTAFHGbPvqzxBaTgKP4ub",
+      "stake": "1623960074436770304696789221204",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "trust-nodes.poolv1.near",
+      "public_key": "ed25519:BsxzSsbxyFGrcQLbfFGzUjSjWBxSyqLFuraxj1TC3e2E",
+      "stake": "1581330661055526721430056219878",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "kiln.poolv1.near",
+      "public_key": "ed25519:GAekByYrSuo3seuaGQx7V1ZTC3gWZY8JxZJ4aWW76LiT",
+      "stake": "1508404585445552690368531255860",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "qbit.poolv1.near",
+      "public_key": "ed25519:5DqZLnDu6PMEyhJzc5NhiMsoWeYMWG1bC4AULyafoXMv",
+      "stake": "1493186045773797648348147700209",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "eno-blockdaemon0.pool.near",
+      "public_key": "ed25519:JggqxwuhKxfuwFNXiK1b93Cbv6tBefizUb4gRezKaEt",
+      "stake": "1419807707134251579683139487299",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "nearai.pool.near",
+      "public_key": "ed25519:3ttkyrE9QhhHFWqLGdh9teqT2pq2aEQqZ8w8wBsvmpo2",
+      "stake": "1400666639797321347544271057051",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "hb436_pool.poolv1.near",
+      "public_key": "ed25519:7oU4C3vWqkeup7aMfjyV1ojt7yKX7ShLfvNCahBRy1eW",
+      "stake": "1376866025609074227917918282295",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "brea.poolv1.near",
+      "public_key": "ed25519:8dce49J5G28yMGRcSiDnYNFh7GBSma8TmYaw5mGTSH1Z",
+      "stake": "1355498616502615227429169584253",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "masternode24.poolv1.near",
+      "public_key": "ed25519:5ZyaXsGCya4Sch5bqUfohvo7iRFYB9ancRouggWRsiDU",
+      "stake": "1291045287996753211401282509358",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "stardust.poolv1.near",
+      "public_key": "ed25519:6rxCJpTnrT6NFuGg6d5Dj3FEUz1ScNU9u35ywB3dYhrX",
+      "stake": "1249488740576405017141708566763",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "luganodes.pool.near",
+      "public_key": "ed25519:6JjoQie2ALes22KYGp57zjAzNQFj9xoAivtq6FXbLVhv",
+      "stake": "1229842334811889955135367420247",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "avado.poolv1.near",
+      "public_key": "ed25519:FdLWsf42e3Sc7bdKMtxJMgWRP21ysZDSXFnS2vTwTaaA",
+      "stake": "1177619512579222433783301936050",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "stakely_io.poolv1.near",
+      "public_key": "ed25519:HWp9E3gP91s25ddMS9xUWuzbJUpVGiPoitu5bT6hqMHs",
+      "stake": "1120307651621433378858332637445",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "01node.poolv1.near",
+      "public_key": "ed25519:5xz7EbcnPqabwoFezdJBxieK8S7XLsdHHuLwM4vLLhFt",
+      "stake": "1117685552467904680392853781952",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "bisontrails2.poolv1.near",
+      "public_key": "ed25519:BrLmFJArKkLWK1A4BumfnDGYrfaQ53H7YEPxWmqJ4bgA",
+      "stake": "1104928375992212735534614605809",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "dexagon.poolv1.near",
+      "public_key": "ed25519:AQHwptR3Ho348BpFXJDjkxpWMW5ZwN7xWM3XWAWSEEgs",
+      "stake": "1073642858671542897801091388935",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "atomic-nodes.poolv1.near",
+      "public_key": "ed25519:CpVAHE3JpfDoEPqjBDgYEjgG8JhM5BFKbjUD2N1EuvAL",
+      "stake": "1027558375236878197684220140216",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "staking4all.poolv1.near",
+      "public_key": "ed25519:4U6YykNAidG1MDcwZr1YSo4WsawppEmLqbv1R9XazcXM",
+      "stake": "1024380274328163261202201245786",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "lavenderfive.poolv1.near",
+      "public_key": "ed25519:HXiLVGFiMssLHH6H36G7AsaYhBankPNgd4b7uNsXzQVF",
+      "stake": "1014228757836066724747782446814",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "polkachu.poolv1.near",
+      "public_key": "ed25519:CRo22dZDNJ8hbnjisHMo7D8kZACzko2XYdxz5Lea6mwp",
+      "stake": "929489049248652339362284863610",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "smart-stake.poolv1.near",
+      "public_key": "ed25519:A6wpkLQiYqPZ1rbd9s5S1Bg3LxccVsQqiCRDUXwzJ6Hx",
+      "stake": "923430143160401586335453668857",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "northstakenear.poolv1.near",
+      "public_key": "ed25519:DjxvNLFpzQTjQFcf6XfrAxrjuZZmKdm2r7G69RGpZYBm",
+      "stake": "916212195164066940701635561767",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "namdokmai.poolv1.near",
+      "public_key": "ed25519:5E3pSC3WWSMd7MWvLfx2nb3J9qCokuW1ynsQ1djMUwMs",
+      "stake": "854751508678111748896108613288",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "hapi.poolv1.near",
+      "public_key": "ed25519:H3hLJX38sfxHdtJTFZWhWCeo4YCWihTyPsgxjqm1XDan",
+      "stake": "849285589461982153312090451201",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "near-prime.poolv1.near",
+      "public_key": "ed25519:F4FeUWfduhEDrs1XrfzbXueh24HvM6w6ATJm6NrQD6bY",
+      "stake": "835507146064514197542473968924",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "nodeasy.poolv1.near",
+      "public_key": "ed25519:8mjespqqUePSYSsxYxPqCUsZUuMxVJr1vjBRwFeCke5K",
+      "stake": "829319564508141396045469377257",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "optimusvalidatornetwork.poolv1.near",
+      "public_key": "ed25519:C3CJMKaWdEzkqyNCKwnKud6wDNnzs7Ura63k16zm4LUU",
+      "stake": "798439409596407858136533060931",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "near-prime-public.poolv1.near",
+      "public_key": "ed25519:GGYmBs5opudHYQywRe4veLwryA2K3ir6vovntuCEQnxf",
+      "stake": "778462650472965913931231264830",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "rhea-validator.poolv1.near",
+      "public_key": "ed25519:4ZUeaJErnnwAPvbPVqPwGkfR1YJTPDjP4MeS5DsepLxk",
+      "stake": "771122665181007469411613363971",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "p2pstaking.poolv1.near",
+      "public_key": "ed25519:5sQyP6NwRWZVVfyQ7wtXzm6wDVLQn4TTaJauGeugR1Q3",
+      "stake": "745772660121264501789351435642",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "hashquark.poolv1.near",
+      "public_key": "ed25519:3YDdmN1vhF7yAWnYxGMHY46jcLE9h11HvEeF6Kntugeq",
+      "stake": "700296405540107512935841688586",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "fresh.poolv1.near",
+      "public_key": "ed25519:6YHLXhohY8kMnkp5Jw4HrJ52xtdyt1rcP6AaWkKzh3ED",
+      "stake": "692394977220786545139774819862",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "pangdao.poolv1.near",
+      "public_key": "ed25519:C35kAQVW6MHoWtUZ599WHXamRXVZnrHMVD1q85FERiem",
+      "stake": "677986989516852111077276309176",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "wackazong.poolv1.near",
+      "public_key": "ed25519:6REdNqRNpkm5buNzuHujhZfaSGyHqLbTFSTWvY3JYvNs",
+      "stake": "667610048081444443843753004812",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "getblockio.poolv1.near",
+      "public_key": "ed25519:CPbwhh3kyqkyuQTpQE2Y1RBWA7SrjXSo3LVKCwTMvqbG",
+      "stake": "662956786835839547703980465071",
+      "validator_stake_struct_version": "V1"
+    },
+    {
+      "account_id": "pathrocknetwork.poolv1.near",
+      "public_key": "ed25519:2iJQLVXubWafG7K1NzGVvjP54UJCgVg3cuPMktw8r7uQ",
+      "stake": "629578732220134702019382608907",
+      "validator_stake_struct_version": "V1"
+    }
+  ],
+  "prev_block_hash": "B1GQqxy1SpPt6Vww1ZxVjiDjr3M7cwK7NXnYqxjVg46b"
+}
