@@ -8,20 +8,36 @@ Beyond a checkpoint given at deployment and NEAR's own consensus assumptions, no
 the contract checks mainnet's validator signatures, merkle paths and the state trie itself. The
 node and the relayer that supply data can lie; they cannot make the contract accept a lie.
 
-## The chain of checks
+## How the contract decides
 
-```
-checkpoint (trusted at `new`): a mainnet block + its epoch's block producers
-  └─ epoch by epoch: a block entering epoch E+1 carries next_bps; sha256(borsh(next_bps))
-     must equal its signed next_bp_hash                                    [NEP-25]
-head H: endorsements of the block after H (approvals for height H+2) by > 2/3
-  of the stake of H's epoch's block producers (ed25519)         check_approvals
-B = H, or a block before H: path from hash(B) to H.block_merkle_root       block_proof
-B.prev_state_root: path from sha256(state_root) of the account's shard     state_root_proof
-state_root: trie nodes to key 0x02 ‖ account_id ‖ 0x02 ‖ borsh(public_key)  trie::lookup
-value: AccessKey { nonce: u64, permission: FullAccess }  (exactly 9 bytes, tag 1)
-B.timestamp ≥ now − freshness_window_ns (set at `new`; 5 min here)
-```
+`prove_access_key(proof)` answers yes only if every step below holds. Each step relies only on the
+one before it; the first rests on the checkpoint given at deployment.
+
+1. **The contract knows mainnet's block producers.** `new` takes a mainnet block and the block
+   producers (keys, stakes) of its epoch: the one trusted input. Each next epoch's set is learned
+   from a block entering that epoch: it lists the next set (`next_bps`), whose hash must equal the
+   block's `next_bp_hash`, which the current set has signed (NEP-25). See `Contract::accept`.
+2. **The head block H is mainnet's.** H comes with the validators' approvals of the block after
+   it. Each ed25519 signature is verified against the block producers of H's epoch, and the
+   signers must hold more than 2/3 of that epoch's stake; such a block is final on mainnet. See
+   `check_approvals`.
+3. **Block B is in H's history.** B is H itself (the usual case, no path needed) or an earlier
+   block, with a merkle path from B's hash to `H.block_merkle_root`, the root over all blocks
+   before H (`block_proof`).
+4. **B is fresh.** B's timestamp is at most `freshness_window_ns` (set at `new`, 5 min here)
+   behind the fork's clock.
+5. **The state root is B's.** A block header commits to the state of every shard:
+   `prev_state_root` is a merkle root over the shards' state roots. A merkle path from
+   `sha256(state_root)` to B's `prev_state_root` makes `state_root` one of them
+   (`state_root_proof`).
+6. **The key is in that state.** Trie nodes lead from `state_root` to the key
+   `0x02 ‖ account_id ‖ 0x02 ‖ borsh(public_key)`; a node is read only if its sha256 is the
+   reference its parent holds, so extra or forged nodes are never used (`trie::lookup`).
+7. **It is a full access key.** The value is `AccessKey { nonce: u64, permission }`, and the
+   permission must be `FullAccess`: exactly 9 bytes, tag 1.
+
+The answer is `{account_id, public_key, nonce, block_hash, block_height, block_timestamp_ns}`;
+any failed step panics with the step's reason.
 
 Approvals are aligned with the block producers of H's epoch, one slot each. At the last block of
 an epoch mainnet appends slots for the next epoch's new producers; as in NEP-25, only the epoch's
