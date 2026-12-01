@@ -38,6 +38,22 @@ What a passing proof states: in the state that final mainnet block B commits to,
 `freshness_window_ns` old, the account has this key with `FullAccess`. A full node reads the same
 fact from its database; the contract checks it without one.
 
+## Where the contract runs
+
+Testnet is only the host here. Its consensus plays no part in the mainnet facts: those rest on
+mainnet's validator signatures alone. Any chain running nearcore can host the contract, a private
+fork included: it needs the stock `sha256` and `ed25519_verify` host functions and room for
+~13 Tgas per call (more for a block entering an epoch).
+
+The host chain is still trusted for two things:
+
+- executing the contract as written and keeping its state (the head, the block producer sets);
+- the clock: freshness compares B's timestamp with the host's block timestamp. Host validators
+  that set the time back would make a proof from before a key was deleted fresh again.
+
+On a private fork both come down to the fork's own validators, whom its users already trust for
+everything else.
+
 ## How the contract decides
 
 `prove_access_key(proof)` answers yes only if every step below holds. Each step relies only on the
@@ -193,7 +209,9 @@ forge anything; what it must do is not fall behind. A false "yes" then takes one
    endorse a state transition that adds the key; block producers include the chunk honestly and
    the contract, which does not re-execute, accepts it. Nodes tracking the shard would see it.
 4. **Cryptography:** a sha256 collision or second preimage, or an ed25519 forgery.
-5. **A bug here.** The trie decoder ([contract/src/trie.rs](contract/src/trie.rs)) and the byte
+5. **The host chain's validators.** They execute the contract and set its clock; turning the
+   clock back replays a proof from before a key was deleted.
+6. **A bug here.** The trie decoder ([contract/src/trie.rs](contract/src/trie.rs)) and the byte
    layouts ([contract/src/types.rs](contract/src/types.rs)) are checked against mainnet data, not
    fuzzed or reviewed: a decoder that returns another key's value would be a forgery.
 
