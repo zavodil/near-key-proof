@@ -32,8 +32,9 @@ enum Command {
         #[arg(long, default_value_t = DEFAULT_FRESHNESS_WINDOW_NS)]
         freshness_window_ns: u64,
     },
-    /// Arguments of `submit_block`: the next block after the contract's head. Prints nothing when
-    /// mainnet has no newer one.
+    /// Arguments of `submit_block`: the block that takes the contract's head into the next epoch.
+    /// Prints nothing while the head is in mainnet's current epoch: a proof brings its own fresh
+    /// block, and the contract needs one block per epoch to follow the block producers.
     NextBlockArgs {
         #[arg(long)]
         contract: String,
@@ -176,7 +177,10 @@ fn main() -> Result<()> {
                 return Ok(());
             }
             let mut block = rpc_json::light_client_block(&next).map_err(json_err)?;
-            drop_next_bps_within_epoch(&head, &mut block);
+            if head["epoch_id"].as_str() == Some(bs58::encode(block.inner_lite.epoch_id).into_string().as_str()) {
+                eprintln!("contract head {} is in mainnet's current epoch", head["height"]);
+                return Ok(());
+            }
             prune_approvals(&contract_rpc, &contract, &mut block)?;
             eprintln!(
                 "next block: height {} epoch {} (head {} epoch {})",

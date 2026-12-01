@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
-# Moves the contract's head to mainnet's latest light client block, one block per call: the
-# last block of every epoch it is behind, then the latest one. With --watch <seconds>, repeats
-# after that many seconds; the contract needs one block per mainnet epoch (~7 hours), and a
-# node keeps old epochs' blocks for a few epochs only.
+# Takes the contract's head into mainnet's current epoch, one epoch per transaction. With
+# --watch <seconds>, checks again after that many seconds. The contract needs one block per
+# mainnet epoch (~7 hours); a non-archival node keeps old epochs' blocks for a few epochs only.
 # Usage: scripts/relay.sh <contract-account> <signer-account> [--watch <seconds>]
 source "$(dirname "$0")/lib.sh"
 contract="${1:?usage: relay.sh <contract> <signer> [--watch <seconds>]}"
